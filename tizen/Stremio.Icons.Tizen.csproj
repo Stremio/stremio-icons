@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>netstandard2.0</TargetFramework>
+        <EnableDefaultItems>false</EnableDefaultItems>
+        <IncludeBuildOutput>false</IncludeBuildOutput>
+        <NoWarn>$(NoWarn);NU5128</NoWarn>
+
+        <RepoRoot>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)/../'))</RepoRoot>
+        <PackageJson>$([System.IO.File]::ReadAllText('$(RepoRoot)package.json'))</PackageJson>
+        <Version>$([System.Text.RegularExpressions.Regex]::Match('$(PackageJson)', '"version":\s*"([^"]+)"').Groups[1].Value)</Version>
+
+        <NuspecFile>$(MSBuildProjectDirectory)/Stremio.Icons.Tizen.nuspec</NuspecFile>
+        <NuspecProperties>version=$(Version)</NuspecProperties>
+        <NuspecBasePath>$(MSBuildProjectDirectory)</NuspecBasePath>
+        <PackageOutputPath>$(MSBuildProjectDirectory)/out/</PackageOutputPath>
+    </PropertyGroup>
+
+    <Target Name="BuildTizenIcons" BeforeTargets="GenerateNuspec">
+        <Exec Command="node scripts/build.js tizen" WorkingDirectory="$(RepoRoot)" />
+    </Target>
+</Project>

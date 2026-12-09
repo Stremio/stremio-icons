@@ -19,6 +19,7 @@
     "scripts": {
         "build": "node scripts/build.js",
         "build:android": "npm run build -- android",
+        "build:tizen": "npm run build -- tizen",
         "build:react": "npm run build -w react",
         "build:solid": "npm run build -w solid",
         "build:jade": "npm run build -- jade",
