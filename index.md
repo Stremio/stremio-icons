@@ -41,6 +41,8 @@ title: Stremio Icons
 |![day](day.png)|day|
 |![delete](delete.png)|delete|
 |![details](details.png)|details|
+|![device-phone](device-phone.png)|device-phone|
+|![device-tv](device-tv.png)|device-tv|
 |![discover-outline](discover-outline.png)|discover-outline|
 |![discover](discover.png)|discover|
 |![dot-arrow](dot-arrow.png)|dot-arrow|
