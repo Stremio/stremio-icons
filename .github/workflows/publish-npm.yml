@@ -1,4 +1,4 @@
-name: Publish
+name: Publish NPM
 
 on:
   release:
@@ -17,11 +17,15 @@ jobs:
       with:
         node-version: 24
         registry-url: https://registry.npmjs.org/
+
     - name: Checkout
       uses: actions/checkout@v2
+
     - name: Install NPM Dependencies
       run: npm install
+
     - name: Build
       run: npm run build:all
+
     - name: Publish to NPM
       run: npm publish --access public
