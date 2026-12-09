@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package>
+    <metadata>
+        <id>Stremio.Icons.Tizen</id>
+        <version>$version$</version>
+        <title>Stremio Icons for Tizen</title>
+        <authors>Stremio</authors>
+        <requireLicenseAcceptance>false</requireLicenseAcceptance>
+        <license type="expression">MIT</license>
+        <projectUrl>https://github.com/Stremio/stremio-icons/</projectUrl>
+        <description>Icon set for Stremio Tizen client. Icons are installed into the TPK's res/icons/ directory.</description>
+        <tags>stremio icons svg tizen</tags>
+    </metadata>
+    <files>
+        <file src="Stremio.Icons.Tizen.targets" target="build/Stremio.Icons.Tizen.targets" />
+        <file src="icons/*.svg" target="build/icons" />
+    </files>
+</package>

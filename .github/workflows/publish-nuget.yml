@@ -1,0 +1,49 @@
+name: Publish Nuget
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    - name: Setup NodeJS
+      uses: actions/setup-node@v4
+      with:
+        node-version: 24
+
+    - name: Setup Dotnet
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: '8.0.x'
+
+    - name: Install NPM Dependencies
+      run: npm install
+
+    - name: Package
+      run: npm run pack:tizen
+
+    - name: Upload artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: nupkg
+        path: tizen/out/*.nupkg
+        if-no-files-found: error
+
+    - name: Upload to release
+      if: github.event_name == 'release'
+      uses: svenstaro/upload-release-action@v2
+      with:
+        repo_token: ${{ secrets.GITHUB_TOKEN }}
+        file: 'tizen/out/*.nupkg'
+        file_glob: true
+        tag: ${{ github.ref }}
+        overwrite: true

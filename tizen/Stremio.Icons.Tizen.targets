@@ -1,0 +1,7 @@
+<Project>
+    <ItemGroup>
+        <TizenTpkUserIncludeFiles Include="$(MSBuildThisFileDirectory)icons/*.svg">
+            <TizenTpkSubDir>res/icons</TizenTpkSubDir>
+        </TizenTpkUserIncludeFiles>
+    </ItemGroup>
+</Project>
