@@ -37,6 +37,7 @@ title: Stremio Icons
 |![clock](clock.png)|clock|
 |![close](close.png)|close|
 |![cloud-library](cloud-library.png)|cloud-library|
+|![cloud-off](cloud-off.png)|cloud-off|
 |![cloud-sync](cloud-sync.png)|cloud-sync|
 |![day](day.png)|day|
 |![delete](delete.png)|delete|
