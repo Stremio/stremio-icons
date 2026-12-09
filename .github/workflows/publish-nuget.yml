@@ -29,7 +29,7 @@ jobs:
       run: npm install
 
     - name: Package
-      run: npm run pack:tizen
+      run: dotnet pack tizen -c Release
 
     - name: Upload artifact
       uses: actions/upload-artifact@v4
