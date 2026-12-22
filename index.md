@@ -14,7 +14,10 @@ title: Stremio Icons
 |![android](android.png)|android|
 |![anime-outline](anime-outline.png)|anime-outline|
 |![anime](anime.png)|anime|
+|![arrow-back](arrow-back.png)|arrow-back|
 |![arrow-down](arrow-down.png)|arrow-down|
+|![arrow-forward](arrow-forward.png)|arrow-forward|
+|![arrow-up](arrow-up.png)|arrow-up|
 |![aspect-ratio](aspect-ratio.png)|aspect-ratio|
 |![audio-tracks](audio-tracks.png)|audio-tracks|
 |![audio](audio.png)|audio|
